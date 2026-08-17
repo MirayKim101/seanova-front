@@ -1,0 +1,45 @@
+.app-sheet {
+    @apply
+    h-auto
+    max-h-none
+    rounded-[20px]
+    border-0
+    bg-page
+    p-8
+    shadow-none
+    outline-none;
+}
+
+
+/* Скрываем стандартную кнопку закрытия shadcn */
+
+.app-sheet > button:not(.app-sheet__close) {
+    @apply hidden;
+}
+
+
+/* Наша кнопка закрытия */
+
+.app-sheet__close {
+    @apply
+    absolute
+    top-4
+    right-4
+    flex
+    size-8
+    shrink-0
+    cursor-pointer
+    items-center
+    justify-center
+    border-0
+    bg-transparent
+    p-0
+    outline-none;
+}
+
+
+.app-sheet__close-icon {
+    @apply
+    size-5
+    text-icon-base-default;
+}

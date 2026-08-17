@@ -1,0 +1,42 @@
+.app-badge {
+    @apply inline-flex
+    w-auto
+    shrink-0
+    items-center
+    justify-center
+    gap-0
+    whitespace-normal
+    overflow-visible
+    rounded-none
+    border-0
+    bg-transparent
+    p-0
+    text-inherit
+    font-normal
+    shadow-none
+    outline-none
+    transition-none
+    focus-visible:border-transparent
+    focus-visible:ring-0
+    [&>svg]:size-auto
+    [&>svg]:pointer-events-auto
+    [a&]:hover:bg-transparent;
+}
+
+.app-badge--primary {
+    @apply min-w-5
+    h-5
+    rounded-full
+    px-1
+    bg-surface-primary-default
+    text-text-primary-on-color-default;
+}
+
+.app-badge--error {
+    @apply min-w-5
+    h-5
+    rounded-full
+    px-1
+    bg-surface-error-default
+    text-text-on-color-heading;
+}

@@ -1,0 +1,15 @@
+/* 1. Vendor */
+@import "./vendors/index.css";
+
+/* 2. Base */
+@import "./base/fonts.css";
+@import "./base/style.css";
+
+/* 3. Design tokens */
+@import "./tokens/index.css";
+
+/* 4. Application */
+@import "./layouts/index.css";
+@import "./components/ui/index.css";
+@import "./components/index.css";
+@import "./pages/index.css";

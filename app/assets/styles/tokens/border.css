@@ -1,0 +1,73 @@
+@theme inline {
+    /* Base */
+    --color-border-base-default: var(--neutral-950);
+    --color-border-base-hover: var(--neutral-800);
+    --color-border-base-disabled: var(--neutral-200);
+
+    --color-border-base-subtle-default: var(--neutral-200);
+    --color-border-base-subtle-hover: var(--neutral-300);
+    --color-border-base-subtle-disabled: var(--neutral-50);
+
+    /* On color */
+    --color-border-on-color-default: var(--neutral-0);
+    --color-border-on-color-hover: var(--neutral-100);
+    --color-border-on-color-disabled: var(--white-alpha-20);
+
+    --color-border-on-color-subtle-default: var(--neutral-950);
+    --color-border-on-color-subtle-hover: var(--neutral-800);
+    --color-border-on-color-subtle-disabled: var(--neutral-200);
+
+    /* Primary */
+    --color-border-primary-default: var(--blue-500);
+    --color-border-primary-hover: var(--blue-700);
+    --color-border-primary-disabled: var(--blue-200);
+
+    --color-border-primary-subtle-default: var(--blue-100);
+    --color-border-primary-subtle-hover: var(--blue-200);
+    --color-border-primary-subtle-disabled: var(--blue-50);
+
+    /* Secondary */
+    --color-border-secondary-default: var(--red-600);
+    --color-border-secondary-hover: var(--red-700);
+    --color-border-secondary-disabled: var(--red-300);
+
+    --color-border-secondary-subtle-default: var(--red-100);
+    --color-border-secondary-subtle-hover: var(--red-200);
+    --color-border-secondary-subtle-disabled: var(--red-50);
+
+    /* Information */
+    --color-border-information-default: var(--orange-500);
+    --color-border-information-hover: var(--orange-600);
+    --color-border-information-disabled: var(--orange-200);
+
+    --color-border-information-subtle-default: var(--orange-100);
+    --color-border-information-subtle-hover: var(--orange-200);
+    --color-border-information-subtle-disabled: var(--orange-50);
+
+    /* Information 2 */
+    --color-border-information-2-default: var(--purple-500);
+    --color-border-information-2-hover: var(--purple-600);
+    --color-border-information-2-disabled: var(--purple-100);
+
+    --color-border-information-2-subtle-default: var(--purple-100);
+    --color-border-information-2-subtle-hover: var(--purple-200);
+    --color-border-information-2-subtle-disabled: var(--purple-50);
+
+    /* Error */
+    --color-border-error-default: var(--red-600);
+    --color-border-error-hover: var(--red-700);
+    --color-border-error-disabled: var(--red-300);
+
+    --color-border-error-subtle-default: var(--red-100);
+    --color-border-error-subtle-hover: var(--red-300);
+    --color-border-error-subtle-disabled: var(--red-50);
+
+    /* Success */
+    --color-border-success-default: var(--green-500);
+    --color-border-success-hover: var(--green-600);
+    --color-border-success-disabled: var(--green-200);
+
+    --color-border-success-subtle-default: var(--green-100);
+    --color-border-success-subtle-hover: var(--green-200);
+    --color-border-success-subtle-disabled: var(--green-50);
+}

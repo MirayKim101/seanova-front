@@ -1,0 +1,68 @@
+@theme inline {
+    /* Default */
+    --color-text-default-heading: var(--neutral-950);
+    --color-text-default-body: var(--neutral-900);
+    --color-text-default-caption: var(--neutral-600);
+    --color-text-default-descriptor: var(--neutral-400);
+
+    /* On color */
+    --color-text-on-color-heading: var(--neutral-0);
+    --color-text-on-color-body: var(--neutral-0);
+    --color-text-on-color-caption: var(--neutral-100);
+    --color-text-on-color-descriptor: var(--neutral-100);
+
+    /* Primary */
+    --color-text-primary-default: var(--blue-500);
+    --color-text-primary-hover: var(--blue-700);
+    --color-text-primary-disabled: var(--blue-200);
+
+    --color-text-primary-on-color-default: var(--blue-100);
+    --color-text-primary-on-color-hover: var(--blue-200);
+    --color-text-primary-on-color-disabled: var(--blue-300);
+
+    /* Secondary */
+    --color-text-secondary-default: var(--red-600);
+    --color-text-secondary-hover: var(--red-700);
+    --color-text-secondary-disabled: var(--red-200);
+
+    --color-text-secondary-on-color-default: var(--red-100);
+    --color-text-secondary-on-color-hover: var(--red-300);
+    --color-text-secondary-on-color-disabled: var(--red-400);
+
+    /* Base */
+    --color-text-base-default: var(--neutral-950);
+    --color-text-base-hover: var(--neutral-700);
+    --color-text-base-disabled: var(--neutral-300);
+
+    --color-text-base-on-color-default: var(--neutral-0);
+    --color-text-base-on-color-hover: var(--neutral-100);
+    --color-text-base-on-color-disabled: var(--neutral-500);
+
+    /* Error */
+    --color-text-error-default: var(--red-700);
+    --color-text-error-hover: var(--red-800);
+
+    --color-text-error-on-color-default: var(--red-100);
+    --color-text-error-on-color-hover: var(--red-300);
+
+    /* Information */
+    --color-text-information-default: var(--orange-500);
+    --color-text-information-hover: var(--orange-700);
+
+    --color-text-information-on-color-default: var(--orange-100);
+    --color-text-information-on-color-hover: var(--orange-300);
+
+    /* Information 2 */
+    --color-text-information-2-default: var(--purple-500);
+    --color-text-information-2-hover: var(--purple-700);
+
+    --color-text-information-2-on-color-default: var(--purple-50);
+    --color-text-information-2-on-color-hover: var(--purple-200);
+
+    /* Success */
+    --color-text-success-default: var(--green-500);
+    --color-text-success-hover: var(--green-600);
+
+    --color-text-success-on-color-default: var(--green-50);
+    --color-text-success-on-color-hover: var(--green-200);
+}

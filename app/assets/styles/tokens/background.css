@@ -1,0 +1,12 @@
+@theme inline {
+    --color-page: var(--neutral-0);
+
+    --color-page-secondary: var(--neutral-100);
+
+    --color-background: var(--blue-100);
+
+    --color-surface: var(--neutral-0);
+
+    --color-surface-secondary: var(--neutral-100);
+}
+

@@ -1,0 +1,89 @@
+/* Base */
+
+.app-dialog {
+    @apply
+    flex
+    flex-col
+    overflow-hidden
+    border-0
+    bg-transparent
+    p-0
+    shadow-dialog;
+}
+
+.app-dialog__title {
+    @apply
+    text-heading-xl
+    font-semibold
+    text-text-default-heading;
+}
+
+/* Header */
+
+.app-dialog__header {
+    @apply block text-left;
+}
+
+
+/* Content */
+
+.app-dialog__content {
+    @apply
+    flex
+    min-h-0
+    flex-1
+    flex-col
+    overflow-hidden;
+}
+
+
+/* Footer */
+
+.app-dialog__footer {
+    @apply block;
+}
+
+
+
+/* Variants */
+
+.app-dialog--default {
+    @apply rounded-3xl
+    bg-page
+    p-10;
+}
+
+.app-dialog--large {
+    @apply rounded-[20px]
+    bg-surface
+    p-15;
+}
+
+
+/* Drawer */
+
+.app-dialog--drawer {
+    @apply
+    rounded-t-[20px]
+    rounded-b-none
+    bg-surface
+    px-4
+    py-6
+    h-full
+    shadow-none;
+}
+
+
+/* Close */
+
+.app-dialog__close {
+    @apply absolute
+    top-6
+    right-6
+    z-10
+    flex
+    size-10
+    items-center
+    justify-center
+    bg-transparent;
+}

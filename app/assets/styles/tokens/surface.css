@@ -1,0 +1,81 @@
+@theme inline {
+    /* Base */
+    --color-surface-base-default: var(--neutral-950);
+    --color-surface-base-hover: var(--neutral-800);
+    --color-surface-base-disabled: var(--neutral-200);
+
+    --color-surface-base-subtle-default: var(--neutral-100);
+    --color-surface-base-subtle-hover: var(--neutral-200);
+    --color-surface-base-subtle-disabled: var(--neutral-50);
+
+    /* On color */
+    --color-surface-on-color-default: var(--neutral-0);
+    --color-surface-on-color-hover: var(--neutral-100);
+    --color-surface-on-color-disabled: var(--white-alpha-20);
+
+    --color-surface-on-color-subtle-default: var(--neutral-950);
+    --color-surface-on-color-subtle-hover: var(--neutral-800);
+    --color-surface-on-color-subtle-disabled: var(--neutral-200);
+
+    /* Primary */
+    --color-surface-primary-default: var(--blue-500);
+    --color-surface-primary-hover: var(--blue-700);
+    --color-surface-primary-disabled: var(--blue-200);
+
+    --color-surface-primary-on-color-default: var(--blue-600);
+    --color-surface-primary-on-color-hover: var(--blue-700);
+    --color-surface-primary-on-color-disabled: var(--blue-400);
+
+    --color-surface-primary-subtle-default: var(--blue-100);
+    --color-surface-primary-subtle-hover: var(--blue-200);
+    --color-surface-primary-subtle-disabled: var(--blue-50);
+
+    /* Secondary */
+    --color-surface-secondary-default: var(--red-600);
+    --color-surface-secondary-hover: var(--red-700);
+    --color-surface-secondary-disabled: var(--red-300);
+
+    --color-surface-secondary-on-color-default: var(--red-700);
+    --color-surface-secondary-on-color-hover: var(--red-500);
+    --color-surface-secondary-on-color-disabled: var(--red-800);
+
+    --color-surface-secondary-subtle-default: var(--red-100);
+    --color-surface-secondary-subtle-hover: var(--red-200);
+    --color-surface-secondary-subtle-disabled: var(--red-50);
+
+    /* Information */
+    --color-surface-information-default: var(--orange-500);
+    --color-surface-information-hover: var(--orange-600);
+    --color-surface-information-disabled: var(--orange-200);
+
+    --color-surface-information-subtle-default: var(--orange-100);
+    --color-surface-information-subtle-hover: var(--orange-200);
+    --color-surface-information-subtle-disabled: var(--purple-500);
+
+    /* Information 2 */
+    --color-surface-information-2-default: var(--orange-50);
+    --color-surface-information-2-hover: var(--purple-600);
+    --color-surface-information-2-disabled: var(--purple-100);
+
+    --color-surface-information-2-subtle-default: var(--purple-100);
+    --color-surface-information-2-subtle-hover: var(--purple-200);
+    --color-surface-information-2-subtle-disabled: var(--purple-50);
+
+    /* Error */
+    --color-surface-error-default: var(--red-600);
+    --color-surface-error-hover: var(--red-700);
+    --color-surface-error-disabled: var(--red-300);
+
+    --color-surface-error-subtle-default: var(--red-100);
+    --color-surface-error-subtle-hover: var(--red-300);
+    --color-surface-error-subtle-disabled: var(--red-50);
+
+    /* Success */
+    --color-surface-success-default: var(--green-500);
+    --color-surface-success-hover: var(--green-600);
+    --color-surface-success-disabled: var(--green-200);
+
+    --color-surface-success-subtle-default: var(--green-100);
+    --color-surface-success-subtle-hover: var(--green-200);
+    --color-surface-success-subtle-disabled: var(--green-50);
+}

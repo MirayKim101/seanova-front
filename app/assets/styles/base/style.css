@@ -1,0 +1,100 @@
+@utility container {
+    @apply mx-auto h-full w-full max-w-[1540px] ;
+}
+
+@layer base {
+    html {
+        height: 100%;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply
+        min-h-screen
+        bg-page
+        font-primary
+        text-text-default-body;
+    }
+
+    #__nuxt {
+        min-height: 100vh;
+    }
+
+
+    /* Headings */
+
+    h1 {
+        @apply
+        text-display-xl
+        font-semibold
+        text-text-default-heading;
+    }
+
+    h2 {
+        @apply
+        text-display-lg
+        font-semibold
+        text-text-default-heading;
+    }
+
+    h3 {
+        @apply
+        text-heading-lg
+        font-semibold
+        text-text-default-heading;
+    }
+
+    h4 {
+        @apply
+        text-heading-md
+        font-semibold
+        text-text-default-heading;
+    }
+
+    h5 {
+        @apply
+        text-heading-sm
+        font-semibold
+        text-text-default-heading;
+    }
+
+    h6 {
+        @apply
+        text-heading-xs
+        font-semibold
+        text-text-default-heading;
+    }
+
+
+    /* Body */
+
+    p {
+        @apply
+        text-body
+        font-normal
+        text-text-default-body;
+    }
+
+
+    /* Links */
+
+    a {
+        @apply
+        text-body
+        font-medium
+        text-text-default-body;
+    }
+
+    a:hover {
+        @apply text-text-primary-hover;
+    }
+
+    a:active {
+        @apply text-text-primary-default;
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--color-border-primary-default);
+        outline-offset: 2px;
+    }
+}

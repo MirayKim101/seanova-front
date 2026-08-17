@@ -1,0 +1,159 @@
+
+.app-header-actions__button-badge {
+    @apply
+    ;
+}
+
+/*.app-mega-menu {*/
+/*    @apply static w-full;*/
+/*}*/
+
+/*.app-mega-menu__list {*/
+/*    @apply static;*/
+/*}*/
+
+/*.app-mega-menu__item {*/
+/*    @apply static;*/
+/*}*/
+
+
+/*.app-catalog-menu {*/
+/*    @apply grid grid-cols-[424px_1fr] size-full;*/
+/*}*/
+
+/*.app-catalog-sidebar {*/
+/*    @apply flex*/
+/*    size-full*/
+/*    flex-col*/
+/*    justify-start*/
+/*    gap-3*/
+/*    bg-surface-secondary*/
+/*    p-8;*/
+/*}*/
+
+
+
+
+/*.app-catalog-sidebar-item__content {*/
+/*    @apply flex*/
+/*    items-center*/
+/*    gap-4;*/
+/*}*/
+
+/*.app-catalog-sidebar-item__icon {*/
+/*    @apply flex*/
+/*    items-center*/
+/*    justify-center*/
+/*    rounded-r-xl*/
+/*    p-2*/
+/*    surface-primary-subtle-default*/
+/*    shadow-menu-icon;*/
+/*}*/
+
+/*.app-catalog-sidebar-item__title {*/
+/*    @apply typography-body*/
+/*    font-semibold*/
+/*    text-primary-default;*/
+/*}*/
+
+/*.app-catalog-sidebar-item__arrow {*/
+/*    @apply size-6*/
+/*    icon-primary-default shrink-0;*/
+
+/*}*/
+
+/*.app-catalog-sidebar-item:hover {*/
+/*    @apply surface-primary-subtle-default;*/
+/*}*/
+
+/*.app-catalog-sidebar-item[data-state="active"] {*/
+/*    @apply shadow-menu*/
+/*    surface-primary-default;*/
+/*}*/
+
+/*.app-catalog-sidebar-item__icon {*/
+/*    @apply icon-primary-default;*/
+/*}*/
+
+
+/*.app-catalog-sidebar-item[data-state="active"] .app-catalog-sidebar-item__icon {*/
+/*    @apply*/
+/*    surface-primary-default*/
+/*    icon-on-color-heading;*/
+/*}*/
+
+/*.app-catalog-sidebar-item[data-state="active"] .app-catalog-sidebar-item__title {*/
+/*    @apply text-on-color-heading;*/
+/*}*/
+
+/*.app-catalog-sidebar-item[data-state="active"] .app-catalog-sidebar-item__arrow {*/
+/*    @apply icon-on-color-heading;*/
+/*}*/
+
+
+/*.app-catalog-content {*/
+/*    @apply flex*/
+/*    size-full*/
+/*    flex-col*/
+/*    gap-10*/
+/*    p-8*/
+/*    bg-surface;*/
+/*}*/
+
+.app-catalog-content__title {
+    @apply flex items-center gap-4 typography-h4 text-text-default-heading;
+}
+
+/*.app-catalog-content__link {*/
+/*    @apply flex*/
+/*    size-8*/
+/*    items-center*/
+/*    justify-center*/
+/*    rounded-lg*/
+/*    surface-base-subtle-default;*/
+/*}*/
+
+/*.app-catalog-content__link-icon {*/
+/*    @apply size-6 shrink-0 stroke-[#313336];*/
+
+/*}*/
+
+/*.app-catalog-section {*/
+/*    @apply flex*/
+/*    flex-col*/
+/*    gap-3;*/
+/*}*/
+
+/*.app-catalog-section__image {*/
+/*    @apply size-[100px];*/
+/*}*/
+
+/*.app-catalog-section__image img {*/
+/*    @apply block*/
+/*    size-full*/
+/*    object-contain;*/
+/*}*/
+
+/*.app-catalog-section__title {*/
+/*    @apply flex*/
+/*    items-center*/
+/*    gap-2.5*/
+/*    typography-h6*/
+/*    text-text-default-heading;*/
+/*}*/
+
+/*.app-catalog-section__title-icon {*/
+/*    @apply size-5 shrink-0 stroke-[#313336];*/
+
+/*}*/
+
+/*.app-catalog-section__groups {*/
+/*    @apply flex*/
+/*    flex-col*/
+/*    gap-2;*/
+/*}*/
+
+/*.app-catalog-section-item {*/
+/*    @apply typography-body*/
+/*    text-default-body;*/
+/*}*/

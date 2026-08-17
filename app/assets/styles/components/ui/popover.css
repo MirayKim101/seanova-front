@@ -1,0 +1,6 @@
+.app-popover {
+    @apply
+    rounded-xl
+    border-0
+    shadow-popover;
+}

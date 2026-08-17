@@ -1,0 +1,27 @@
+.app-input {
+    @apply
+    h-auto
+    w-full
+    min-w-0
+    rounded-none
+    border-0
+    bg-transparent
+    p-0
+    text-inherit
+    shadow-none
+    outline-none
+    transition-none
+    placeholder:text-inherit
+    focus-visible:border-transparent
+    focus-visible:ring-0
+    disabled:pointer-events-none
+    disabled:cursor-not-allowed
+    disabled:opacity-100
+    md:text-inherit;
+}
+
+.app-input::-webkit-search-cancel-button,
+.app-input::-webkit-search-decoration {
+    appearance: none;
+    -webkit-appearance: none;
+}

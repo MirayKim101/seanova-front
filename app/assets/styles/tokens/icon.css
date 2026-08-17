@@ -1,0 +1,68 @@
+@theme inline {
+    /* Default */
+    --color-icon-default-heading: var(--neutral-950);
+    --color-icon-default-body: var(--neutral-900);
+    --color-icon-default-caption: var(--neutral-600);
+    --color-icon-default-descriptor: var(--neutral-400);
+
+    /* On color */
+    --color-icon-on-color-heading: var(--neutral-0);
+    --color-icon-on-color-body: var(--neutral-0);
+    --color-icon-on-color-caption: var(--neutral-100);
+    --color-icon-on-color-descriptor: var(--neutral-100);
+
+    /* Primary */
+    --color-icon-primary-default: var(--blue-500);
+    --color-icon-primary-hover: var(--blue-700);
+    --color-icon-primary-disabled: var(--blue-200);
+
+    --color-icon-primary-on-color-default: var(--blue-100);
+    --color-icon-primary-on-color-hover: var(--blue-200);
+    --color-icon-primary-on-color-disabled: var(--blue-300);
+
+    /* Secondary */
+    --color-icon-secondary-default: var(--red-600);
+    --color-icon-secondary-hover: var(--red-700);
+    --color-icon-secondary-disabled: var(--red-200);
+
+    --color-icon-secondary-on-color-default: var(--red-100);
+    --color-icon-secondary-on-color-hover: var(--red-300);
+    --color-icon-secondary-on-color-disabled: var(--red-400);
+
+    /* Base */
+    --color-icon-base-default: var(--neutral-950);
+    --color-icon-base-hover: var(--neutral-700);
+    --color-icon-base-disabled: var(--neutral-300);
+
+    --color-icon-base-on-color-default: var(--neutral-0);
+    --color-icon-base-on-color-hover: var(--neutral-100);
+    --color-icon-base-on-color-disabled: var(--neutral-500);
+
+    /* Error */
+    --color-icon-error-default: var(--red-700);
+    --color-icon-error-hover: var(--red-800);
+
+    --color-icon-error-on-color-default: var(--red-100);
+    --color-icon-error-on-color-hover: var(--red-300);
+
+    /* Information */
+    --color-icon-information-default: var(--orange-500);
+    --color-icon-information-hover: var(--orange-700);
+
+    --color-icon-information-on-color-default: var(--orange-100);
+    --color-icon-information-on-color-hover: var(--orange-300);
+
+    /* Information 2 */
+    --color-icon-information-2-default: var(--purple-500);
+    --color-icon-information-2-hover: var(--purple-700);
+
+    --color-icon-information-2-on-color-default: var(--purple-50);
+    --color-icon-information-2-on-color-hover: var(--purple-200);
+
+    /* Success */
+    --color-icon-success-default: var(--green-500);
+    --color-icon-success-hover: var(--green-600);
+
+    --color-icon-success-on-color-default: var(--green-50);
+    --color-icon-success-on-color-hover: var(--green-200);
+}

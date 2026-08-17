@@ -1,0 +1,8 @@
+@utility public-layout {
+    @apply flex min-h-screen flex-col;
+}
+
+@utility public-layout__main {
+    @apply flex-1;
+}
+

@@ -1,0 +1,58 @@
+.app-command {
+    @apply
+    h-auto
+    w-full
+    rounded-none
+    bg-transparent
+    text-text-default-body
+    shadow-none;
+}
+
+.app-command__list {
+    @apply
+    max-h-none
+    overflow-x-hidden
+    overflow-y-auto;
+}
+
+.app-command__empty {
+    @apply
+    py-6
+    text-center
+    text-body-sm
+    font-normal
+    text-text-default-caption;
+}
+
+.app-command__group {
+    @apply
+    overflow-hidden
+    p-0
+    text-text-default-body;
+}
+
+.app-command__group [data-slot="command-group-heading"] {
+    @apply
+    px-0
+    py-0
+    text-caption
+    font-normal
+    text-text-default-caption;
+}
+
+.app-command__item {
+    @apply
+    cursor-pointer
+    rounded-none
+    px-0
+    py-0
+    text-body-sm
+    font-normal
+    text-text-default-body
+    outline-none
+    transition-none
+    data-[highlighted]:bg-transparent
+    data-[highlighted]:text-text-default-body
+    data-[disabled]:pointer-events-none
+    data-[disabled]:opacity-50;
+}

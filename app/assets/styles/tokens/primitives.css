@@ -1,0 +1,78 @@
+:root {
+    /* Neutral */
+    --neutral-0: #FFFFFF;
+    --neutral-50: #F9FAFA;
+    --neutral-100: #F1F2F3;
+    --neutral-200: #E3E6E8;
+    --neutral-300: #C7CDD1;
+    --neutral-400: #ACB3BA;
+    --neutral-500: #909AA3;
+    --neutral-600: #74818C;
+    --neutral-700: #636E76;
+    --neutral-800: #525A61;
+    --neutral-900: #42474B;
+    --neutral-950: #313336;
+
+    /* Blue */
+    --blue-50: #F5F8FA;
+    --blue-100: #E6EDF3;
+    --blue-200: #CCDAE7;
+    --blue-300: #6791B8;
+    --blue-400: #346DA0;
+    --blue-500: #014888;
+    --blue-600: #074073;
+    --blue-700: #0D385E;
+
+    /* Red */
+    --red-50: #FDF5F5;
+    --red-100: #FBE5E5;
+    --red-200: #F7CCCC;
+    --red-300: #F09999;
+    --red-400: #E86666;
+    --red-500: #E13333;
+    --red-600: #D90000;
+    --red-700: #B40606;
+    --red-800: #8F0D0D;
+
+    /* Orange */
+    --orange-50: #FFFBF5;
+    --orange-100: #FEF4E5;
+    --orange-200: #FDE9CC;
+    --orange-300: #FBD399;
+    --orange-500: #F49200;
+    --orange-600: #CA7B06;
+    --orange-700: #9F640D;
+
+    /* Purple */
+    --purple-50: #F4E5FB;
+    --purple-100: #E9CCF7;
+    --purple-200: #D499F0;
+    --purple-500: #9300D9;
+    --purple-600: #7C06B4;
+    --purple-700: #650D8F;
+
+    /* Green */
+    --green-50: #E8FBF2;
+    --green-100: #D1F7E6;
+    --green-200: #A4EFCD;
+    --green-500: #1CB26E;
+    --green-600: #1D8D5B;
+
+    /* Alpha */
+    --white-alpha-20: #FFFFFF33;
+
+    /*Z-index*/
+    --z-header: 1000;
+
+    /*Shadows*/
+
+    --shadow-header: 0 8px 12px 0 rgb(0 0 0 / 0.1);
+    --shadow-popover: 0 0 1px rgb(0 0 0 / 40%), 0 8px 24px -6px rgb(0 0 0 / 16%);
+    --shadow-menu: 0 0 0 2px var(--blue-500);
+    --shadow-menu-icon: 4px 0 12px -4px rgb(55 65 74 / 20%);
+    --shadow-dialog: 0 8px 25px 0 rgba(0, 15, 31, 0.07);
+
+    /* Transition */
+    --transition-base: 300ms;
+
+}

@@ -1,0 +1,7 @@
+@theme inline {
+    --shadow-header: var(--shadow-header);
+    --shadow-popover: var(--shadow-popover);
+    --shadow-menu: var(--shadow-menu);
+    --shadow-menu-icon: var(--shadow-menu-icon);
+    --shadow-dialog: var(--shadow-dialog);
+}

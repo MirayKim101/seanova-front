@@ -1,0 +1,128 @@
+/* Base */
+
+.app-search {
+    @apply w-full;
+}
+
+
+/* Field */
+
+.app-search [data-slot="field"] {
+    @apply gap-3;
+}
+
+
+/* Label */
+
+.app-search__label {
+    @apply
+    text-body
+    font-semibold
+    text-text-default-body;
+}
+
+
+/* Control */
+
+.app-search__control {
+    @apply
+    relative
+    flex
+    w-full
+    items-center
+    gap-3
+    overflow-hidden
+    rounded-xl
+    border
+    border-border-base-subtle-default
+    bg-surface
+    px-4
+    py-3;
+}
+
+
+/* Field */
+
+.app-search__field {
+    @apply
+    flex
+    min-w-0
+    flex-1
+    items-center
+    gap-4;
+}
+
+
+/* Input */
+
+.app-search__input {
+    @apply
+    min-w-0
+    flex-1
+    text-body
+    font-normal
+    text-text-default-heading
+    placeholder:text-text-default-caption;
+}
+
+
+/* Search icon */
+
+.app-search__search-icon {
+    @apply shrink-0;
+}
+
+
+/* Clear */
+
+.app-search__clear {
+    @apply shrink-0;
+}
+
+.app-search__clear-icon {
+    @apply shrink-0;
+}
+
+
+/* Submit */
+
+.app-search__submit {
+    @apply shrink-0;
+}
+
+
+/* Submit inside */
+
+.app-search--with-submit.app-search--submit-inside .app-search__control {
+    @apply pr-0;
+}
+
+.app-search--submit-inside .app-search__submit {
+    @apply self-stretch;
+}
+
+
+/* Submit outside */
+
+.app-search--submit-outside [data-slot="field"] {
+    @apply
+    flex-row
+    items-end;
+}
+
+.app-search--submit-outside .app-search__control {
+    @apply flex-1;
+}
+
+.app-search__submit--outside {
+    @apply shrink-0;
+}
+
+
+/* Icon colors */
+
+.app-region-dialog__search .app-search__search-icon {
+    @apply
+    shrink-0
+    stroke-[var(--color-icon-base-default)];
+}

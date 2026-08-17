@@ -1,0 +1,36 @@
+.app-tabs {
+    @apply min-h-0 min-w-0;
+}
+
+.app-tabs__list {
+    @apply
+    flex
+    min-h-0
+    min-w-0
+    rounded-none;
+}
+
+.app-tabs__trigger {
+    @apply
+    relative
+    h-auto
+    w-full
+    cursor-pointer
+    rounded-none
+    border-0
+    bg-transparent
+    p-0
+    shadow-none
+    outline-none
+    transition-none
+    focus-visible:ring-0
+    disabled:pointer-events-none;
+}
+
+.app-tabs__content {
+    @apply
+    min-h-0
+    min-w-0
+    outline-none
+    focus-visible:ring-0;
+}
